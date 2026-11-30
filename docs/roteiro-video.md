@@ -17,4 +17,4 @@ O vídeo foi gravado com a janela real do aplicativo em resolução 1080 × 760,
 
 ## Narração
 
-A versão final usa uma voz portuguesa clara do modelo aberto Piper, `pt_BR-faber-medium`. A voz clonada anterior foi retirada do vídeo porque apresentava artefatos e prejudicava a compreensão. O áudio foi gerado localmente para fins acadêmicos.
+A versão final usa a gravação do usuário em `~/Videos/narracao_pong.wav`. As pausas longas foram removidas, o volume foi normalizado e a velocidade foi ajustada para encaixar exatamente nos 45,2 segundos do vídeo.
