@@ -53,3 +53,4 @@ Os comandos de iniciar, pausar, reiniciar e movimentar raquetes usam métodos pr
 - [Fonte do relatório](docs/relatorio.html)
 - [Vídeo demonstrativo](docs/video-demonstrativo.mp4)
 - [Roteiro do vídeo](docs/roteiro-video.md)
+- [Roteiro de narração e gravação](docs/roteiro-narracao.md)
