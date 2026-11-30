@@ -13,8 +13,8 @@ Arquivo: `video-demonstrativo.mp4`
 9. Apresentação do placar e da organização em classes.
 10. Explicação da thread de processamento e dos sinais Qt usados na interface.
 
-O vídeo foi gravado com a janela real do aplicativo em resolução 1080 × 760, com aproximadamente 55 segundos e narração em português brasileiro.
+O vídeo foi gravado com a janela real do aplicativo em resolução 1080 × 760, com aproximadamente 45 segundos. A partida demonstrada termina com o Jogador 1 vencendo por 5 a 3.
 
 ## Narração
 
-A narração utiliza o modelo XTTS-v2 executado localmente, com a gravação `~/Videos/voz_minha.wav` como referência vocal. O áudio foi sintetizado para fins acadêmicos não comerciais, sob a licença CPML aceita durante a geração.
+A versão final usa uma voz portuguesa clara do modelo aberto Piper, `pt_BR-faber-medium`. A voz clonada anterior foi retirada do vídeo porque apresentava artefatos e prejudicava a compreensão. O áudio foi gerado localmente para fins acadêmicos.
